@@ -1,0 +1,12 @@
+{
+    "model": "Boeing 737-200",
+    "seats": 110,
+    "plane_range": 4000,
+    "ClassName": "Airplane",
+    "methods": {
+        "get_model": "Boeing 737-200",
+        "get_seats": 110,
+        "get_plane_range": 4000,
+        "display_airplane_props": "displayed data: \"airplane model: Boeing 737-200 has 110 available seats and has 4000 km max distance flight\""
+    }
+}

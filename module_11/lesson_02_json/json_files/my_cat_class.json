@@ -1,0 +1,13 @@
+{
+  "obj_data": {
+    "protected_name": "Франц",
+    "protected_age": 4,
+    "protected_gender": "Самец"
+  },
+  "ClassName": "MyCat",
+  "methods": {
+    "property_name": "Франц",
+    "property_age": 4,
+    "property_gender": "Самец"
+  }
+}
