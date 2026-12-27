@@ -52,6 +52,7 @@ def session_logger():
     """
     # Создание логгера
     logger = logging.getLogger('user_actions')
+    logger.propagate = False
     logger.setLevel(logging.INFO)
 
     # Создание обработчика для записи в консоль
@@ -69,7 +70,7 @@ def session_logger():
 
     logger.addHandler(file_handler)
     logger.addHandler(console_handler)
-    logger.propagate = False
+
     return logger
 
 
@@ -77,7 +78,7 @@ if __name__ == '__main__':
     user1 = UserSessions('Alex')
     user1.login()
     user1.change_settings('SuperAlex')
-    time.sleep(5)
+    time.sleep(2)
     user1.logout()
     print()
 
